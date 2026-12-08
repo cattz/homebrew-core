@@ -4,6 +4,7 @@ class Surelog < Formula
   url "https://github.com/chipsalliance/Surelog/archive/refs/tags/v1.95.tar.gz"
   sha256 "e471412eaa3887389a64a2bf17444e095af23c0804d577a4f3f2aa3247f3211c"
   license "Apache-2.0"
+  revision 1
   head "https://github.com/chipsalliance/Surelog.git", branch: "master"
 
   bottle do
