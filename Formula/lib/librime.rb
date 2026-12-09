@@ -7,12 +7,12 @@ class Librime < Formula
   revision 1
 
   bottle do
-    manifest_sha256 "57b60a47306249dd1ec2a451c5afbee363e9731e6badcb33305307ab03e91bfb"
-    sha256 cellar: :any, arm64_golden_gate: "4b4a0ffc260c5d262b2e467556a85fdb8bd70aebd7865862f6a6f96aad346667"
-    sha256 cellar: :any, arm64_tahoe:       "d0dc75b125ffb218f319bf9afc706618a0de5c40b5a5073b44e6094288416c4a"
-    sha256 cellar: :any, arm64_sequoia:     "87424caed3e5d1fcfffaac1f4e018f954fe15027d8df68ca15331f7019b0a8e9"
-    sha256 cellar: :any, arm64_linux:       "e773489031d3eca745bb3bcfd2daa12267dd495d7e12a78b99c60e1082adf5ab"
-    sha256 cellar: :any, x86_64_linux:      "e5e35ddb7f335adccf207236ae356f501a6485d8fe281967c0ea48f2de0ae311"
+    manifest_sha256 "e4b3bde2953ec7fe8f04b2b72c434b9c914b134a644660e4ca4dccc11af7b308"
+    sha256 cellar: :any, arm64_golden_gate: "6f7e5622d801f12306edf196c98a945e2747b6fd6855cd71b93161932ad8251a"
+    sha256 cellar: :any, arm64_tahoe:       "6be985cc349063b7067bc2c5cd9d04a3f2f1a618ff9ecc04bdb1c653e534f352"
+    sha256 cellar: :any, arm64_sequoia:     "bd01d7edf28e475568a7fac9ee7e9e747fb32e53629bed166f8e9d1819079e67"
+    sha256 cellar: :any, arm64_linux:       "9ae42e8b5edb2555a351feaf4f80172e9f6d5d2eb42cf0304e126540f4b40ef2"
+    sha256 cellar: :any, x86_64_linux:      "b13c6e72df5a549c1c0ac47af6a1509e2791669c8acc701c81b2b76383f4b08e"
   end
 
   depends_on "boost" => :build
