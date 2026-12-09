@@ -7,12 +7,12 @@ class Fastnetmon < Formula
   revision 17
 
   bottle do
-    manifest_sha256 "7bb08939dd6d37be9eedfa1a5637d3750979be009c29151bfbd57c83c5a5b16e"
-    sha256 cellar: :any, arm64_golden_gate: "5171a0aea5cad33ed596bbad8ced72a1bef6c8c37c5a4b0db22ea77f7e2af5b0"
-    sha256 cellar: :any, arm64_tahoe:       "79af6b5aefdca3a2e0534a1300ab49a1ef358241f2910ba79cc711c69e6f3b3a"
-    sha256 cellar: :any, arm64_sequoia:     "bf165844099701863ebad9daa20830d05983cc68d74e30cddd59f089f46eab5a"
-    sha256               arm64_linux:       "8065df4008949729e7a027b9d390c4ca879143a4b584ee056cacdcb7d5d9abb5"
-    sha256               x86_64_linux:      "3e66702b8df660fe83e4ea7c8c6bfce09b4862e2bfb68d16dc462db501557d70"
+    manifest_sha256 "a207e12bd0c1fcf41cf11a7265e0898e29828b730808257666314677bb0bf1e7"
+    sha256 cellar: :any, arm64_golden_gate: "7d9148a26778597f5ec2a992e7278e04cd1be7df034edb43191102dec0e1a18e"
+    sha256 cellar: :any, arm64_tahoe:       "b92225a90da9483bf2fc1ce0cfaacc73ef57354ea366df0407341c9e9c92d95d"
+    sha256 cellar: :any, arm64_sequoia:     "9e15bbd172d4117ff5280a8f2077da918a3ba751b76ed8f94ed90ff0664ec86a"
+    sha256               arm64_linux:       "d7a07c932d419381d599171a1ffd0b896bffcbf1440f441c582dd331b11ef8d7"
+    sha256               x86_64_linux:      "43347fa70e811595a5968cdd365bcc67111da1da7c8ea9331c6ba694eee7ecde"
   end
 
   depends_on "cmake" => :build
