@@ -1,8 +1,8 @@
 class Tdb < Formula
   desc "Trivial DataBase, by the Samba project"
   homepage "https://tdb.samba.org/"
-  url "https://www.samba.org/ftp/tdb/tdb-1.4.15.tar.gz"
-  sha256 "fba09d8df1f1b9072aeae8e78b2bd43c5afef20b2f6deefa633aa14a377a8dd2"
+  url "https://www.samba.org/ftp/tdb/tdb-1.4.16.tar.gz"
+  sha256 "2e0482c4c8578f0b740bff6b849dbe8a0c79e601edbf4f8fe25f2bee58b98ec8"
   license all_of: [
     "LGPL-3.0-or-later",
     "GPL-3.0-or-later", # tools/
