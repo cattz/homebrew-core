@@ -4,7 +4,7 @@ class OsmPbf < Formula
   url "https://github.com/openstreetmap/OSM-binary/archive/refs/tags/v1.8.0.tar.gz"
   sha256 "18ec63e28a42073db62e8fb59134b8bd410c29e8eb1d8ec1759efc9501fbf41a"
   license "LGPL-3.0-or-later"
-  revision 2
+  revision 3
 
   bottle do
     manifest_sha256 "7f144659d4f0f4e8c872ede1b9e70ce3536470ac201d45f3fe9dd392f7e303d8"
