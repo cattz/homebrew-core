@@ -1,8 +1,8 @@
 class Workerd < Formula
   desc "JavaScript and WebAssembly runtime for Cloudflare Workers"
   homepage "https://github.com/cloudflare/workerd"
-  url "https://github.com/cloudflare/workerd/archive/refs/tags/v1.20261006.1.tar.gz"
-  sha256 "5dc1faa5fc15f4489b8f3cabe58391b494a42b18c756b318c34ee0cc5b8b6b8a"
+  url "https://github.com/cloudflare/workerd/archive/refs/tags/v1.20261208.1.tar.gz"
+  sha256 "84a3b049e90e990e8bb5c95580a77c016958729ca0782bc0fbdbb354e814f5f4"
   license "Apache-2.0"
   compatibility_version 1
   head "https://github.com/cloudflare/workerd.git", branch: "main"
@@ -40,9 +40,12 @@ class Workerd < Formula
     ENV.remove "PATH", Superenv.shims_path
     ENV.prepend_path "PATH", formula_opt_bin("llvm") if OS.linux?
 
+    # Homebrew's Bazel reports a different version string from upstream's, which changes module
+    # extension digests in `MODULE.bazel.lock`, so let Bazel refresh it instead of failing.
     args = %W[
       --config=release
       --jobs=#{ENV.make_jobs}
+      --lockfile_mode=update
       --repo_contents_cache=
       --action_env=PATH=#{ENV["PATH"]}
       --host_action_env=PATH=#{ENV["PATH"]}
