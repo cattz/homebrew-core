@@ -37,6 +37,8 @@ class OdoDev < Formula
 
   conflicts_with "odo", because: "odo also ships 'odo' binary"
 
+  deny_network_access!
+
   def install
     # Replace `-dirty` suffix in `--version` output with `-Homebrew`.
     inreplace "Makefile", "--dirty", "--dirty=-Homebrew"
