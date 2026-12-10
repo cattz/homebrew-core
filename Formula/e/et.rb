@@ -4,6 +4,7 @@ class Et < Formula
   url "https://github.com/MisterTea/EternalTerminal/archive/refs/tags/et-v7.1.1.tar.gz"
   sha256 "7f5ab26f5cc18e66184d806648a2437c447b549ca106a7e6107f793435e39270"
   license "Apache-2.0"
+  revision 1
 
   bottle do
     manifest_sha256 "56c979b7a0d16a59373d5e89e021d184e48cbd4a01b2f6983f73e93012ca174a"
